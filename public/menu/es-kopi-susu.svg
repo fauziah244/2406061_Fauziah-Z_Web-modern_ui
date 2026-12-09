@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Es Kopi Susu">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7dd3fc"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+  <rect width="400" height="300" fill="url(#g)"/>
+  <circle cx="320" cy="60" r="80" fill="#ffffff" opacity="0.12"/>
+  <ellipse cx="200" cy="225" rx="85" ry="14" fill="#000000" opacity="0.15"/>
+  <path d="M160 100 h80 l-14 105 a30 30 0 0 1 -52 0 z" fill="#ffffff" opacity="0.7"/>
+  <rect x="172" y="118" width="56" height="55" rx="8" fill="#78350f"/>
+  <rect x="182" y="140" width="36" height="22" rx="5" fill="#451a03"/>
+  <circle cx="188" cy="128" r="6" fill="#bae6fd" opacity="0.8"/>
+  <circle cx="212" cy="150" r="5" fill="#bae6fd" opacity="0.8"/>
+  <path d="M200 70 l10 18 h-20 z" fill="#bae6fd"/>
+  <text x="200" y="262" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="bold" fill="#ffffff">Es Kopi Susu</text>
+</svg>
